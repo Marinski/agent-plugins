@@ -458,9 +458,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jakubkrehel/skills.git",
-        "sha": "d574cc8a576dc24256ad38268b8d03d86724a1b3"
+        "sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
       },
-      "description": "Skills for building great product interfaces: typography, colors, layout, accessibility, UI polish and writing."
+      "description": "Skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing."
     },
     {
       "name": "caveman",
@@ -468,7 +468,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/juliusbrussee/caveman.git",
-        "sha": "2e08b9177c07bb7249a8a2d1a6758e5db281d002"
+        "sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
       },
       "category": "productivity"
     },
@@ -659,8 +659,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mattpocock/skills.git",
-        "sha": "b0618bc436ad893b3c5e84e55fba86586d34a404"
+        "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da"
       },
+      "version": "1.3.2",
       "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
       "category": "engineering",
       "keywords": [
@@ -766,7 +767,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/mql5-development",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "End-to-end MQL5 Expert Advisor development: EA architecture (5-layer wiring, OnTick, IsNewBar), risk engine (position sizing, drawdown guards, prop firm rules), signal generation (SMC/ICT, indicators, multi-timeframe confluence), market regime detection (trend/range, volatility, session, news filters), and trade lifecycle management (trailing stops, breakeven, partial closes, pyramiding).",
       "license": "MIT",
@@ -789,7 +790,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/metatrader-platform",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "MetaTrader 4/5 platform operations, Python API integration, and HTTP API bridge usage. Covers terminal installation and configuration (Windows/macOS/Linux), SSL/certificate management, 2FA/TOTP setup, MetaTrader5 Python package workflows, mt5-httpapi bridge for REST-based account/symbol/trade data, and platform automation scripts.",
       "license": "MIT",
@@ -811,7 +812,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/metatrader-research",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "Backtesting methodology and trading performance analytics for MetaTrader strategies. Covers MT5 Strategy Tester configuration, walk-forward and Monte Carlo analysis, overfitting detection, performance metric computation (Sharpe, Calmar, Profit Factor, drawdown), Python-based pandas evaluation pipelines, imported HTML report parsing, and experiment tracking for EA variants.",
       "license": "MIT",
@@ -827,6 +828,77 @@
         "python",
         "pandas",
         "mt5"
+      ]
+    },
+    {
+      "name": "metatrader-ai",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
+        "path": "plugins/metatrader-ai",
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
+      },
+      "description": "MetaTrader 5's AI features: its own MCP servers (terminal and MetaEditor) and built-in AI Assistant. Run Strategy Tester backtests and optimizations that tell the truth (always read the tester journal), pick the tick model from the strategy, write and compile Expert Advisors, and keep the AI away from real trades. Includes how to backtest a strategy properly in MetaTrader 5.",
+      "license": "MIT",
+      "category": "trading",
+      "keywords": [
+        "metatrader-5",
+        "mt5",
+        "mcp",
+        "strategy-tester",
+        "backtesting",
+        "optimization",
+        "metaeditor",
+        "ai-assistant"
+      ]
+    },
+    {
+      "name": "ubs-app",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
+        "path": "plugins/ubs-app",
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
+      },
+      "description": "The UBS Optimizer app through its own MCP server: MetaTrader 5 optimisations of the UBS expert advisor, stress tests on real ticks with a real hold-out, and portfolios picked and sized for an account with loss limits, from one stated goal to portfolio variants. The agent decides the experiments; the scripts carry them out.",
+      "license": "MIT",
+      "category": "trading",
+      "keywords": [
+        "ubs-optimizer",
+        "metatrader-5",
+        "optimization",
+        "stress-test",
+        "out-of-sample",
+        "portfolio",
+        "prop-firm",
+        "position-sizing",
+        "mcp",
+        "backtesting"
+      ]
+    },
+    {
+      "name": "sbp-app",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
+        "path": "plugins/sbp-app",
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
+      },
+      "description": "Strategy Builder Professional (SBP) through its Sai MCP server, in a browser tab of your own: operate the app safely (rate limit, device lock, destructive-actions switch), run generator research with a real hold-out on imported broker data, judge families before strategies, go from one stated goal to portfolio variants sized to loss limits, and backtest the exports properly in MetaTrader 5. Renamed from strategy-builder-pro.",
+      "license": "MIT",
+      "category": "trading",
+      "keywords": [
+        "backtesting",
+        "forex",
+        "mcp",
+        "metatrader-5",
+        "out-of-sample",
+        "portfolio",
+        "prop-firm",
+        "robustness",
+        "sbp",
+        "strategy-builder",
+        "strategy-generation"
       ]
     },
     {
@@ -854,7 +926,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/mql-developer",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "Comprehensive MQL4/MQL5 development reference for MetaTrader 4 and 5: language syntax for both dialects, OOP and EA architecture patterns, order/position and risk operations, custom indicators and UI panels, WebRequest/REST/JSON external communication, Strategy Tester and walk-forward backtesting, code protection and licensing, and MQL4-to-MQL5 migration. Vendored verbatim from ThomasPraun/mql-developer.",
       "license": "MIT",
@@ -878,7 +950,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/trading-fundamentals",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "Forex macroeconomic fundamentals reference. Interprets CPI, GDP, NFP, PMI, rate decisions, employment, trade balance, current account, housing, wages, and confidence/survey releases across USD, EUR, GBP, GER, JPY, CAD, AUD, NZD, CHF, and CNY, with trading context and high-value release ranking per currency.",
       "license": "MIT",
@@ -910,7 +982,7 @@
         "source": "git-subdir",
         "url": "https://github.com/algotradingspace-dev/metatrader-skills.git",
         "path": "plugins/trading-web-systems",
-        "sha": "98145306012c4f604e41538e44d64fdc94ef9291"
+        "sha": "f2a51c8daf168a614b7dfa1bdd9e81758ab1e05c"
       },
       "description": "Elite TypeScript/React fintech and trading systems engineering: decimal-safe money arithmetic, trading metric implementations (Sharpe, Calmar, Drawdown, Profit Factor), real-time WebSocket market data feeds on Cloudflare Durable Objects, live-price React hooks, trading dashboard UI (PriceTicker, OrderBook), and OHLCV ingestion pipelines.",
       "license": "MIT",
@@ -933,13 +1005,16 @@
     },
     {
       "name": "metatrader-skills-all",
-      "description": "Installs every plugin from metatrader-skills: mql5-development, metatrader-platform, metatrader-research, mt5-httpapi, mql-developer, trading-fundamentals, trading-web-systems",
+      "description": "Installs every plugin from metatrader-skills: mql5-development, metatrader-platform, metatrader-research, metatrader-ai, ubs-app, sbp-app, mt5-httpapi, mql-developer, trading-fundamentals, trading-web-systems",
       "source": "./bundles/empty",
       "strict": false,
       "dependencies": [
         "mql5-development@marinski-plugins",
         "metatrader-platform@marinski-plugins",
         "metatrader-research@marinski-plugins",
+        "metatrader-ai@marinski-plugins",
+        "ubs-app@marinski-plugins",
+        "sbp-app@marinski-plugins",
         "mt5-httpapi@marinski-plugins",
         "mql-developer@marinski-plugins",
         "trading-fundamentals@marinski-plugins",
@@ -952,10 +1027,10 @@
         "source": "git-subdir",
         "url": "https://github.com/pskoett/pskoett-ai-skills.git",
         "path": "plugin",
-        "sha": "5a836dc7163da6799fe34ed4283da6d7f0358f14"
+        "sha": "8aaf6e460ab03152a8c4c1aaebe9506acedffb28"
       },
-      "description": "Two-loop skill pipeline for Claude Code. Inner loop (plan-interview, intent-framed-agent, context-surfing, verify-gate, self-healing, simplify-and-harden) catches failures in-session — including active runtime recovery via self-healing when a command, test, build, helper, env, or external service fails mid-task. Outer loop (learning-aggregator, harness-updater, eval-creator, pre-flight-check) captures recurring patterns, promotes them to CLAUDE.md as permanent rules, and turns failures into regression tests. The harness gets stronger with every cycle.",
-      "version": "2.6.2",
+      "description": "Two-loop skill pipeline for Claude Code. Inner loop (morpheus, intent-framed-agent, session-context, context-surfing, verify-gate, self-healing, simplify-and-harden; plan-interview strictly opt-in) starts with first-principles framing and catches failures in-session — including active runtime recovery via self-healing when a command, test, build, helper, env, or external service fails mid-task. Outer loop (learning-aggregator, self-improvement, eval-creator, pre-flight-check) captures recurring patterns, promotes them to CLAUDE.md as permanent rules with human approval, and turns failures into regression tests. The harness gets stronger with every cycle.",
+      "version": "2.9.2",
       "license": "MIT",
       "repository": "https://github.com/pskoett/pskoett-skills",
       "keywords": [
@@ -993,11 +1068,11 @@
     },
     {
       "name": "marketing-skills",
-      "description": "50 marketing skills for technical marketers and founders: CRO, copywriting, cold email, prospecting, SEO, AI SEO, paid ads, SMS, ad creative, video production, image generation, co-marketing, churn prevention, pricing, referrals, revenue operations, sales enablement, customer research, site architecture, comprehensive AARRR-structured marketing plans, public relations and earned media, offer design, event marketing and webinars, and more",
+      "description": "53 marketing skills for technical marketers and founders: CRO, copywriting, cold email, prospecting, SEO, AI SEO, paid ads, SMS, ad creative, video production, image generation, co-marketing, churn prevention, pricing, referrals, revenue operations, sales enablement, customer research, site architecture, comprehensive AARRR-structured marketing plans, public relations and earned media, offer design, event marketing and webinars, and more",
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "1efedbc5148b54b2f0f6c6c9fe0be62e151c7fff"
+        "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1"
       }
     },
     {
@@ -1055,7 +1130,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/DietrichGebert/ponytail.git",
-        "sha": "9cc65d03aa2da1db7121b912d03596409ee340b8"
+        "sha": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
       },
       "category": "productivity"
     },
@@ -1066,7 +1141,7 @@
         "source": "git-subdir",
         "url": "https://github.com/elayadesign/ai-design-skills.git",
         "path": "skills/landing-page-design",
-        "sha": "1c1e97cb9878e236552c772092dda7adcdddbcb2"
+        "sha": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213"
       },
       "category": "design",
       "keywords": [
@@ -1086,7 +1161,7 @@
         "source": "git-subdir",
         "url": "https://github.com/elayadesign/redesign-skill.git",
         "path": "skills/redesign-existing-projects",
-        "sha": "64627f6ebe7a7a2f17c0affe4fe5838e2d46a876"
+        "sha": "7df13f6a289f4a7f91c5fe3efd70f51fd584ec28"
       },
       "category": "design",
       "keywords": [
